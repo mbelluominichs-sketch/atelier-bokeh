@@ -1,0 +1,7 @@
+{
+  "appId": "io.github.mbelluominichs_sketch.atelierbokeh",
+  "appName": "Atelier Bokeh",
+  "webDir": "www",
+  "server": { "androidScheme": "https" },
+  "android": { "allowMixedContent": false }
+}

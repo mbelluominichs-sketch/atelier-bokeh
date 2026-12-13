@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">Atelier Bokeh</string>
+    <string name="title_activity_main">Atelier Bokeh</string>
+    <string name="package_name">io.github.mbelluominichs_sketch.atelierbokeh</string>
+    <string name="custom_url_scheme">io.github.mbelluominichs_sketch.atelierbokeh</string>
+</resources>

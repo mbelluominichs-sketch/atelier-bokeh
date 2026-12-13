@@ -1,0 +1,22 @@
+{
+  "name": "atelier-bokeh",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Atelier: bokeh suave y parámetros de cámara sobre tus fotos",
+  "license": "MIT",
+  "scripts": {
+    "sync": "cap sync android"
+  },
+  "dependencies": {
+    "@capacitor/android": "^6.2.0",
+    "@capacitor/core": "^6.2.0",
+    "@capacitor/filesystem": "^6.0.2",
+    "@capacitor/share": "^6.0.3"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "^6.2.0",
+    "@fontsource/cormorant-garamond": "^5.1.0",
+    "@fontsource/inter": "^5.1.0",
+    "heic2any": "0.0.4"
+  }
+}
